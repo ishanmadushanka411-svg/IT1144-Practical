@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Projects by Alex Rivera - IT Student Portfolio" />
+  <title>Projects | Alex Rivera</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       NAVIGATION BAR (identical structure across all pages)
+       script.js will add class="active" to the Projects link
+       ===================================================== -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">&lt;<span>Alex</span>/&gt;</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle mobile menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ===================================================
+         PAGE HEADER
+         =================================================== -->
+    <header class="page-header">
+      <div class="container">
+        <span class="section-label">My Work</span>
+        <h1 class="section-title">Featured <span>Projects</span></h1>
+        <p class="section-subtitle">
+          A selection of academic and personal projects that reflect my
+          growth in software development, computer science fundamentals,
+          and systems thinking.
+        </p>
+      </div>
+    </header>
+
+    <!-- ===================================================
+         PROJECTS GRID
+         - CSS Grid with auto-fit columns (see style.css)
+         - Each card contains a .btn-card button with data-*
+           attributes that the modal in script.js reads.
+         =================================================== -->
+    <section class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <h2 class="sr-only" id="projects-heading">Project List</h2>
+
+        <!-- CSS Grid layout: auto-fit min 300px per column -->
+        <div class="projects-grid">
+
+          <!-- =============================================
+               PROJECT CARD 1: HTML/CSS Portfolio Website
+               ============================================= -->
+          <article class="project-card">
+            <span class="project-number">// 01</span>
+            <h3 class="project-title">Responsive Portfolio Website</h3>
+            <p class="project-desc">
+              A fully responsive, multi-page personal portfolio website built from
+              scratch using only HTML5, CSS3, and Vanilla JavaScript. Features include
+              a dark-theme UI, CSS Grid and Flexbox layouts, a typing animation hero
+              section, scroll-triggered skill progress bars, and client-side form
+              validation — no frameworks used.
+            </p>
+            <div class="tech-tags">
+              <span class="tag">HTML5</span>
+              <span class="tag">CSS3</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">CSS Grid</span>
+              <span class="tag">Flexbox</span>
+            </div>
+            <!-- data-* attributes store modal content. script.js reads these on click. -->
+            <button class="btn-card"
+              data-label="Project 01"
+              data-title="Responsive Portfolio Website"
+              data-tech="HTML5, CSS3, Vanilla JavaScript, CSS Grid, Flexbox, IntersectionObserver API"
+              data-desc="
+                <strong>Overview:</strong> This project demonstrates mastery of core web technologies
+                without relying on external frameworks or CSS libraries. Every UI component — from
+                the frosted-glass navbar to the animated skill bars — was designed and implemented
+                from scratch.
+                <br><br>
+                <strong>Key Features:</strong> Fixed responsive navigation with mobile hamburger menu,
+                a hero section with a recursive typing animation using setTimeout(), scroll-triggered
+                CSS transitions via the IntersectionObserver API, CSS Custom Properties for a
+                consistent design system, and a contact form with comprehensive client-side validation
+                including regex email checking and live field feedback.
+                <br><br>
+                <strong>What I Learned:</strong> Deepened understanding of the CSS cascade, specificity,
+                and modern layout techniques. Gained practical experience with browser Web APIs and
+                writing self-documenting, commented JavaScript for academic review.
+              ">
+              View Case Study
+            </button>
+          </article>
+
+          <!-- =============================================
+               PROJECT CARD 2: CS50 Computer Science Project
+               ============================================= -->
+          <article class="project-card">
+            <span class="project-number">// 02</span>
+            <h3 class="project-title">CS50 Finance — Stock Trading App</h3>
+            <p class="project-desc">
+              A full-stack web application built as the final project for Harvard's
+              CS50x course. Users can register, log in, look up real stock quotes
+              via the IEX API, buy and sell shares, and view a live portfolio dashboard.
+              Backend logic handles session management, SQL transactions, and input
+              sanitisation to prevent injection attacks.
+            </p>
+            <div class="tech-tags">
+              <span class="tag">Python</span>
+              <span class="tag">Flask</span>
+              <span class="tag">SQLite</span>
+              <span class="tag">Jinja2</span>
+              <span class="tag">REST API</span>
+            </div>
+            <button class="btn-card"
+              data-label="Project 02"
+              data-title="CS50 Finance — Stock Trading App"
+              data-tech="Python, Flask, SQLite, Jinja2, IEX Cloud REST API, HTML/CSS"
+              data-desc="
+                <strong>Overview:</strong> CS50 Finance is a simulated stock trading platform completed
+                as part of Harvard's renowned CS50 Introduction to Computer Science course. It
+                demonstrates a full MVC (Model-View-Controller) architecture using Python and Flask.
+                <br><br>
+                <strong>Key Features:</strong> Secure user registration and session-based authentication,
+                real-time stock quote lookups via the IEX Cloud API, transaction history with persistent
+                SQLite storage, and a dashboard summarising portfolio value. Parameterised SQL queries
+                prevent injection attacks.
+                <br><br>
+                <strong>What I Learned:</strong> Backend web development with Python Flask, relational
+                database design with SQLite, consuming third-party REST APIs, HTTP request handling, and
+                the importance of input validation and security at the server level.
+              ">
+              View Case Study
+            </button>
+          </article>
+
+          <!-- =============================================
+               PROJECT CARD 3: Python Automation Script
+               ============================================= -->
+          <article class="project-card">
+            <span class="project-number">// 03</span>
+            <h3 class="project-title">File Organiser — Python Automation Script</h3>
+            <p class="project-desc">
+              A command-line Python script that monitors a specified directory (e.g.,
+              Downloads folder) and automatically sorts files into categorised
+              sub-folders based on file extension — Images, Documents, Videos,
+              Archives, and Code. Includes a dry-run mode for safe previewing and
+              a detailed activity log file.
+            </p>
+            <div class="tech-tags">
+              <span class="tag">Python 3</span>
+              <span class="tag">os / shutil</span>
+              <span class="tag">argparse</span>
+              <span class="tag">logging</span>
+              <span class="tag">Automation</span>
+            </div>
+            <button class="btn-card"
+              data-label="Project 03"
+              data-title="File Organiser — Python Automation Script"
+              data-tech="Python 3, os module, shutil module, argparse, logging module"
+              data-desc="
+                <strong>Overview:</strong> This utility script solves a practical everyday problem:
+                keeping the Downloads folder tidy. It showcases Python's standard library for
+                file system interaction, command-line interface design, and defensive error handling.
+                <br><br>
+                <strong>Key Features:</strong> Scans a target directory recursively, maps each file
+                to a category by extension, moves files into auto-created sub-folders, supports a
+                --dry-run flag to preview actions without moving anything, and writes a timestamped
+                log file for auditability.
+                <br><br>
+                <strong>What I Learned:</strong> Working with Python's os and shutil modules for
+                cross-platform file operations, designing reusable CLI tools with argparse,
+                implementing structured logging, and writing defensive code that handles edge cases
+                like duplicate filenames and permission errors.
+              ">
+              View Case Study
+            </button>
+          </article>
+
+        </div><!-- /.projects-grid -->
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       CASE STUDY MODAL
+       - Hidden by default (no .open class)
+       - script.js adds .open class when a card button is clicked,
+         which triggers the CSS fade-in / slide-up animation.
+       - Content is dynamically written by the openModal() function.
+       ===================================================== -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+
+      <!-- Close button: script.js attaches a click listener to .modal-close -->
+      <button class="modal-close" aria-label="Close modal">&times;</button>
+
+      <!-- These elements are populated by script.js openModal(data) -->
+      <span class="modal-label" id="modal-label">Case Study</span>
+      <h2 class="modal-title" id="modal-title"></h2>
+      <div class="modal-body" id="modal-body"></div>
+      <div class="modal-tech tech-tags" id="modal-tech"></div>
+
+    </div>
+  </div>
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2025 <span>Alex Rivera</span>. Built with HTML, CSS &amp; Vanilla JS.</p>
+      <nav class="footer-social" aria-label="Social media links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:alex.rivera@example.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

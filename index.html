@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Viewport meta tag: essential for responsive design on mobile devices -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Professional IT Student Portfolio - Aspiring DevOps Engineer and Cloud Architect" />
+  <title>Alex Rivera | IT Student Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       NAVIGATION BAR
+       - position: fixed (stays at top while scrolling)
+       - Active class is applied by script.js setActiveLink()
+       - Hamburger toggle for mobile is handled by script.js
+       ===================================================== -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+
+      <!-- Brand / Logo -->
+      <a href="index.html" class="nav-logo">
+        &lt;<span>Alex</span>/&gt;
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <!-- Hamburger Button (visible only on mobile via CSS) -->
+      <button class="nav-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+    </div>
+  </nav>
+
+  <!-- =====================================================
+       MAIN CONTENT
+       ===================================================== -->
+  <main>
+
+    <!-- ===================================================
+         HERO SECTION
+         - Typing animation target: <span id="typed-text">
+         - The JS function runTypingAnimation() fills this span
+           character by character from the roles[] array
+         =================================================== -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-content">
+
+        <p class="hero-greeting">// Hello, World! I am</p>
+
+        <h1 class="hero-name" id="hero-heading">Alex Rivera</h1>
+
+        <!-- Typing animation area -->
+        <!-- JS uses getElementById('typed-text') to update this span -->
+        <div class="hero-roles" aria-live="polite" aria-label="Rotating role titles">
+          <span class="hero-roles-prefix">&gt;_</span>
+          <!-- This span is the typing target. JS replaces its textContent on each tick -->
+          <span id="typed-text"></span>
+          <!-- Blinking cursor - pure CSS animation defined in style.css -->
+          <span class="cursor" aria-hidden="true"></span>
+        </div>
+
+        <p class="hero-description">
+          A passionate IT undergraduate at the University of Technology,
+          specialising in software development, cloud infrastructure, and
+          DevOps practices. I build things that live on the internet and
+          break them just enough to learn why they broke.
+        </p>
+
+        <div class="hero-cta">
+          <a href="projects.html" class="btn-primary">View My Work</a>
+          <a href="contact.html" class="btn-secondary">Get In Touch</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================================================
+         SKILLS SECTION
+         - Each .progress-fill has a data-width attribute
+         - IntersectionObserver in script.js reads data-width
+           and sets element.style.width when scrolled into view
+         - CSS transition animates the width change smoothly
+         =================================================== -->
+    <section class="section skills-section" aria-labelledby="skills-heading">
+      <div class="container">
+
+        <span class="section-label">Technical Proficiency</span>
+        <h2 class="section-title" id="skills-heading">Core <span>Skills</span></h2>
+        <hr class="accent-line" aria-hidden="true" />
+
+        <!-- CSS Grid: 2 columns on desktop, 1 column on mobile (see style.css) -->
+        <div class="skills-grid">
+
+          <!-- Skill: Python -->
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Python</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="Python proficiency 85%">
+              <!-- data-width="85" is read by the IntersectionObserver in script.js -->
+              <div class="progress-fill" data-width="85"></div>
+            </div>
+          </div>
+
+          <!-- Skill: HTML & CSS -->
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">HTML & CSS</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="HTML and CSS proficiency 90%">
+              <div class="progress-fill" data-width="90"></div>
+            </div>
+          </div>
+
+          <!-- Skill: C -->
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">C</span>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100" aria-label="C proficiency 70%">
+              <div class="progress-fill" data-width="70"></div>
+            </div>
+          </div>
+
+          <!-- Skill: C++ -->
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">C++</span>
+              <span class="skill-pct">65%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100" aria-label="C++ proficiency 65%">
+              <div class="progress-fill" data-width="65"></div>
+            </div>
+          </div>
+
+          <!-- Skill: JavaScript -->
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency 75%">
+              <div class="progress-fill" data-width="75"></div>
+            </div>
+          </div>
+
+          <!-- Skill: Linux & Bash -->
+          <div class="skill-item">
+            <div class="skill-header">
+              <span class="skill-name">Linux & Bash</span>
+              <span class="skill-pct">72%</span>
+            </div>
+            <div class="progress-track" role="progressbar" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100" aria-label="Linux and Bash proficiency 72%">
+              <div class="progress-fill" data-width="72"></div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       FOOTER (identical across all pages)
+       ===================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+
+      <p class="footer-copy">
+        &copy; 2025 <span>Alex Rivera</span>. Built with HTML, CSS &amp; Vanilla JS.
+      </p>
+
+      <nav class="footer-social" aria-label="Social media links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:alex.rivera@example.com">Email</a>
+      </nav>
+
+    </div>
+  </footer>
+
+  <!-- External script loaded at end of body for performance -->
+  <!-- defer or bottom placement ensures DOM is fully parsed before JS runs -->
+  <script src="script.js"></script>
+
+</body>
+</html>

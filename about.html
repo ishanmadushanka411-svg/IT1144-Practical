@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Alex Rivera - IT Undergraduate Student and Aspiring DevOps Engineer" />
+  <title>About | Alex Rivera</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =====================================================
+       NAVIGATION BAR
+       script.js adds class="active" to the About link
+       ===================================================== -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <a href="index.html" class="nav-logo">&lt;<span>Alex</span>/&gt;</a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle mobile menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- ===================================================
+         PAGE HEADER
+         =================================================== -->
+    <header class="page-header">
+      <div class="container">
+        <span class="section-label">Who I Am</span>
+        <h1 class="section-title">About <span>Me</span></h1>
+        <p class="section-subtitle">
+          IT undergraduate, problem-solver, and life-long learner. Here is
+          my story, background, and what drives me forward in technology.
+        </p>
+      </div>
+    </header>
+
+    <!-- ===================================================
+         ABOUT MAIN SECTION
+         - CSS Grid: two columns on desktop (sidebar + body)
+         - Collapses to single column on tablet/mobile
+         =================================================== -->
+    <section class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <h2 class="sr-only" id="about-heading">About Section</h2>
+
+        <!-- CSS Grid layout: 1fr sidebar | 1.6fr main content -->
+        <div class="about-layout">
+
+          <!-- =============================================
+               LEFT SIDEBAR: Avatar + Quick Info
+               ============================================= -->
+          <aside class="about-sidebar">
+
+            <!-- Avatar placeholder using CSS initials -->
+            <div class="about-avatar-wrapper" aria-hidden="true">
+				<img src="imgk.jpg" alt="Alex Rivera" class="about-avatar-image">
+              <!--<div class="about-avatar-initials">AR</div>-->
+            </div>
+
+            <!-- Quick Info List -->
+            <div class="about-quick-info">
+
+              <div class="info-row">
+                <span class="info-label">Status</span>
+                <span class="info-value accent">&#x25CF; Open to Opportunities</span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">Degree</span>
+                <span class="info-value">BSc Information Technology</span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">University</span>
+                <span class="info-value">University of Technology</span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">Year</span>
+                <span class="info-value">2nd Year (2024 – 2025)</span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">Location</span>
+                <span class="info-value">Colombo, Sri Lanka</span>
+              </div>
+
+              <div class="info-row">
+                <span class="info-label">Languages</span>
+                <span class="info-value">English, Sinhala</span>
+              </div>
+
+            </div>
+          </aside>
+
+          <!-- =============================================
+               RIGHT BODY: Biography, Education, Certs, Interests
+               ============================================= -->
+          <div class="about-body">
+
+            <!-- ---- Biography ---- -->
+            <span class="section-label">Biography</span>
+            <h3 class="section-title" style="font-size: 1.5rem; margin-bottom: var(--space-md);">
+              Passionate about <span>computing fundamentals</span>
+            </h3>
+
+            <div class="about-bio">
+              <p>
+                I am Alex Rivera, a second-year BSc Information Technology student with a deep
+                enthusiasm for understanding how computing systems work at every layer — from
+                bare-metal hardware and operating system internals, all the way up to distributed
+                cloud infrastructure and automated deployment pipelines.
+              </p>
+              <p>
+                My academic journey has given me a strong foundation in programming paradigms
+                (procedural in C, object-oriented in C++ and Python), data structures and
+                algorithms, and web technologies. Outside the curriculum, I pursue self-directed
+                learning through platforms like CS50, freeCodeCamp, and cloud provider
+                training portals.
+              </p>
+              <p>
+                I believe that software engineering is fundamentally about solving real human
+                problems with clarity and precision. I am driven by the challenge of building
+                systems that are not only functional, but also scalable, secure, and maintainable.
+                My long-term goal is to work at the intersection of cloud architecture, DevOps
+                automation, and cybersecurity.
+              </p>
+            </div>
+
+            <!-- ---- Education ---- -->
+            <span class="section-label" style="margin-bottom: var(--space-md); display:block;">Education</span>
+            <div class="info-cards" style="margin-bottom: var(--space-2xl);">
+
+              <div class="info-card">
+                <p class="info-card-title">BSc (Hons) Information Technology</p>
+                <p class="info-card-sub">University of Technology, Faculty of Computing</p>
+                <p class="info-card-date">2023 – 2027 (Expected)</p>
+              </div>
+
+              <div class="info-card">
+                <p class="info-card-title">G.C.E. Advanced Level — Physical Science Stream</p>
+                <p class="info-card-sub">Richmond College, Galle</p>
+                <p class="info-card-date">Completed 2022 &nbsp;|&nbsp; Combined Maths, Physics, ICT</p>
+              </div>
+
+            </div>
+
+            <!-- ---- Certifications ---- -->
+            <span class="section-label" style="margin-bottom: var(--space-md); display:block;">Certifications &amp; Courses</span>
+            <div class="info-cards" style="margin-bottom: var(--space-2xl);">
+
+              <div class="info-card">
+                <p class="info-card-title">CS50x: Introduction to Computer Science</p>
+                <p class="info-card-sub">Harvard University (via edX)</p>
+                <p class="info-card-date">Completed 2024</p>
+              </div>
+
+              <div class="info-card">
+                <p class="info-card-title">Responsive Web Design Certification</p>
+                <p class="info-card-sub">freeCodeCamp</p>
+                <p class="info-card-date">Completed 2024</p>
+              </div>
+
+              <div class="info-card">
+                <p class="info-card-title">AWS Cloud Practitioner Essentials</p>
+                <p class="info-card-sub">Amazon Web Services Training (In Progress)</p>
+                <p class="info-card-date">Expected 2025</p>
+              </div>
+
+            </div>
+
+            <!-- ---- Career Interests (Chips Layout) ---- -->
+            <span class="section-label" style="margin-bottom: var(--space-md); display:block;">Career Interests</span>
+            <div class="interests-grid">
+              <span class="interest-chip"><span class="chip-icon">☁️</span> Cloud Architecture</span>
+              <span class="interest-chip"><span class="chip-icon">⚙️</span> DevOps &amp; CI/CD</span>
+              <span class="interest-chip"><span class="chip-icon">🔒</span> Cybersecurity</span>
+              <span class="interest-chip"><span class="chip-icon">🐳</span> Containerisation</span>
+              <span class="interest-chip"><span class="chip-icon">🤖</span> Infrastructure as Code</span>
+              <span class="interest-chip"><span class="chip-icon">🌐</span> Full-Stack Web Dev</span>
+              <span class="interest-chip"><span class="chip-icon">📊</span> System Monitoring</span>
+              <span class="interest-chip"><span class="chip-icon">🐧</span> Linux Systems</span>
+            </div>
+
+          </div><!-- /.about-body -->
+        </div><!-- /.about-layout -->
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =====================================================
+       FOOTER
+       ===================================================== -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <p class="footer-copy">&copy; 2025 <span>Alex Rivera</span>. Built with HTML, CSS &amp; Vanilla JS.</p>
+      <nav class="footer-social" aria-label="Social media links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:alex.rivera@example.com">Email</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
